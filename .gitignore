@@ -31,10 +31,8 @@ coverage.xml
 .hypothesis/
 
 # Data and Models
-data/
 models/
 *.h5
 *.pickle
 *.pkl
 *.npy
-*.npz
