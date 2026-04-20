@@ -27,10 +27,13 @@ Install the required libraries using the provided `requirements.txt`:
 pip install -r SignSpeak_Project/requirements.txt
 ```
 
-### 3. Setup MediaPipe Model
-The project requires the `hand_landmarker.task` file to run the AI detector.
-1.  Download the model from the [MediaPipe Hand Landmarker Guide](https://developers.google.com/mediapipe/solutions/vision/hand_landmarker#models).
-2.  Place the downloaded file in the `SignSpeak_Project/models/` directory.
+### 3. Repository Contents
+This repository is fully self-contained. It includes:
+- **`custom_dataset.csv`**: Sample landmark data.
+- **`hand_landmarker.task`**: The required MediaPipe hand detection model.
+- **`sign_language_model.pkl`**: A pre-trained Random Forest classifier.
+
+You can jump straight to **Step 4** in the [Usage](#-how-to-use) section to try the live inference immediately!
 
 ---
 
